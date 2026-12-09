@@ -2,18 +2,18 @@
 
 **Backend Software Engineer · Python & AWS · Mexico**
 
-I build REST APIs and serverless applications in Python. I work on new features and investigate production issues, tracing requests across services to understand where they fail.
+I build APIs and serverless workflows for MVS Hub in Mexico and Argentina. I’ve worked on roughly 50 AWS Lambda functions, adding features and tracing production issues in CloudWatch.
 
-## Featured project · [VoiceDrop](https://github.com/AlanDanielGP/VoiceDrop-Showcase)
+## [VoiceDrop](https://github.com/AlanDanielGP/VoiceDrop-Showcase)
 
-I created VoiceDrop to let viewers send audio clips to live streams. Streamers review each submission and decide when to play approved clips on air.
+I built a way for viewers to send audio clips to live streams without signing up. Streamers decide what goes on air and when. The platform has **233 registered streamers** and has received **15,826 clips** as of December 2026.
 
-[See the product walkthrough](https://github.com/AlanDanielGP/VoiceDrop-Showcase) · [Visit VoiceDrop](https://voicedrop.cloud)
+[Explore the architecture](https://github.com/AlanDanielGP/VoiceDrop-Showcase#from-browser-to-broadcast) · [Visit VoiceDrop](https://voicedrop.cloud)
 
-## Tools I use
+## What I work with
 
 - **Backend** — Python, Django, REST APIs, TypeScript and Next.js
-- **Cloud** — AWS Lambda, API Gateway, Step Functions, DynamoDB, S3 and CloudWatch
+- **AWS** — Lambda, API Gateway, Step Functions, DynamoDB, S3 and CloudWatch
 - **Development** — SQL, Docker, Terraform and unit testing
 
 [Connect on LinkedIn](https://www.linkedin.com/in/alandanielgp/)
